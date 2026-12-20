@@ -5,23 +5,23 @@ class ReloBeta < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/jonaskahn/relo/releases/download/v0.3.11-beta.233.7fd97b92/relo-0.3.11-beta.233.7fd97b92-darwin-arm64.tar.gz"
-      sha256 "f4fbdc566843b4ac36a333a9088ae3d8d8357c3dc599d9aae54d7249fc9be8a3"
+      url "https://github.com/jonaskahn/relo/releases/download/v0.3.11-beta.234.b0673b0c/relo-0.3.11-beta.234.b0673b0c-darwin-arm64.tar.gz"
+      sha256 "d1c18aaf364d3e140bdd478b0c8dadc04c8b728279eba0b9fcb1f830728d4c29"
     end
     on_intel do
-      url "https://github.com/jonaskahn/relo/releases/download/v0.3.11-beta.233.7fd97b92/relo-0.3.11-beta.233.7fd97b92-darwin-amd64.tar.gz"
-      sha256 "bdd9ee7fdc7869d3709e166763d530bf2acb21b04151247a50a88b89de156bf8"
+      url "https://github.com/jonaskahn/relo/releases/download/v0.3.11-beta.234.b0673b0c/relo-0.3.11-beta.234.b0673b0c-darwin-amd64.tar.gz"
+      sha256 "2f109e8d0510919c328cfc27fac4cc12144f81e819b39c6de957fc438329e839"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/jonaskahn/relo/releases/download/v0.3.11-beta.233.7fd97b92/relo-0.3.11-beta.233.7fd97b92-linux-arm64.tar.gz"
-      sha256 "c265f98b5b0c051dba28c63e1549dbad838ab89dd44cd2ae8781760cb9451b96"
+      url "https://github.com/jonaskahn/relo/releases/download/v0.3.11-beta.234.b0673b0c/relo-0.3.11-beta.234.b0673b0c-linux-arm64.tar.gz"
+      sha256 "8e09e98f6bb4c9c4f01bbccc0c951118a4fbca524ae939c5a8e0e9c611964a19"
     end
     on_intel do
-      url "https://github.com/jonaskahn/relo/releases/download/v0.3.11-beta.233.7fd97b92/relo-0.3.11-beta.233.7fd97b92-linux-amd64.tar.gz"
-      sha256 "b8df8419a527b3d5d8b38dbf88a129c67e51e1d4cae04cb192816331d0a6294c"
+      url "https://github.com/jonaskahn/relo/releases/download/v0.3.11-beta.234.b0673b0c/relo-0.3.11-beta.234.b0673b0c-linux-amd64.tar.gz"
+      sha256 "815c0544e02a218dbae6977ff56f7733a9334802ba90c10eb9348d42db6705cb"
     end
   end
 
